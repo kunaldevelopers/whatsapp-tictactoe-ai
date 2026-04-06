@@ -1,0 +1,27 @@
+{
+  "name": "tic-tac-toe-bot",
+  "version": "1.0.0",
+  "description": "Premium Tic Tac Toe WhatsApp Bot with Minimax AI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "cricket",
+    "live-score",
+    "nodejs",
+    "cricbuzz",
+    "bot"
+  ],
+  "author": "Kunal Kumar Pandit",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1",
+    "pino": "^10.3.1",
+    "qrcode": "^1.5.4"
+  }
+}
